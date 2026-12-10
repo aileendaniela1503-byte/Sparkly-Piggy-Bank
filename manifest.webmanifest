@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Sparkly Piggy Bank",
+  "short_name": "Sparkly Piggy",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faefe5",
+  "theme_color": "#faefe5",
+  "icons": [
+    {
+      "src": "./assets/sparkly-piggy.png",
+      "sizes": "1536x1536",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
